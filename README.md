@@ -623,7 +623,7 @@ in the Software without restriction...
 |---------|---------|
 | 🐛 **[Issues](https://github.com/DanixMP/App-Store/issues)** | Bug reports, feature requests |
 | 💬 **[Discussions](https://github.com/DanixMP/App-Store/discussions)** | Questions, ideas, showcase |
-| 📧 **Email** | security@danixmp.dev (security only) |
+| 📧 **Email** | mahdipur97@gmail.com (security only) |
 | ⭐ **Star** | Show your support! |
 
 ---

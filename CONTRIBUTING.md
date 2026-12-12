@@ -166,7 +166,7 @@ async def test_create_app_requires_auth(client: AsyncClient):
 
 **Do not report security vulnerabilities in public issues.**
 
-Email security concerns to: **security@danixmp.dev** (or open a [private advisory](https://github.com/DanixMP/App-Store/security/advisories/new))
+Email security concerns to: **mahdipur97@gmail.com** (or open a [private advisory](https://github.com/DanixMP/App-Store/security/advisories/new))
 
 ## 📞 Getting Help
 
