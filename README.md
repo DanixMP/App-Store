@@ -644,4 +644,6 @@ in the Software without restriction...
 
 **[⬆ Back to Top](#-noomarket--classroom-app-store)**
 
+<!-- Roses are red, violets are blue, this commit is sweet, and so are you 🌹 -->
+
 </div>
