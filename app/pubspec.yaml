@@ -1,0 +1,60 @@
+name: classdrop
+description: nooMarket, the classroom app store for student builds.
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.8
+
+dependencies:
+  animations: ^2.2.0
+  curved_navigation_bar: ^1.0.6
+  dio: ^5.11.1
+  file_picker: ^13.6.0
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_riverpod: ^3.3.2
+  flutter_secure_storage: ^10.3.4
+  go_router: ^17.5.0
+  intl: ^0.20.2
+  moon_design: ^1.1.0
+  shared_preferences: ^2.5.5
+  url_launcher: ^6.3.2
+  uuid: ^4.7.0
+  web: ^1.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  generate: true
+  uses-material-design: true
+  assets:
+    - pubspec.yaml
+    - assets/fonts/InstrumentSans-OFL.txt
+    - assets/fonts/Sora-OFL.txt
+    - assets/fonts/SpaceMono-OFL.txt
+    - assets/fonts/Vazirmatn-OFL.txt
+  fonts:
+    - family: Instrument Sans
+      fonts:
+        - asset: assets/fonts/InstrumentSans-600.ttf
+          weight: 600
+        - asset: assets/fonts/InstrumentSans-700.ttf
+          weight: 700
+    - family: Sora
+      fonts:
+        - asset: assets/fonts/Sora-400.ttf
+          weight: 400
+        - asset: assets/fonts/Sora-600.ttf
+          weight: 600
+    - family: Space Mono
+      fonts:
+        - asset: assets/fonts/SpaceMono-400.ttf
+    - family: Vazirmatn
+      fonts:
+        - asset: assets/fonts/Vazirmatn-400.ttf

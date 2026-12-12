@@ -1,0 +1,28 @@
+# Environment and secrets
+.env
+*.db
+*.db-shm
+*.db-wal
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Runtime data
+backend/data/
+uploads/
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Flutter (app/.gitignore contains platform-specific rules)
+app/.dart_tool/
+app/.flutter-plugins-dependencies
+app/build/
+app/coverage/
